@@ -1,0 +1,2 @@
+bitstring,selection,selected_stocks,number_selected,feasible,expected_return,risk,volatility,sharpe_ratio
+010011,"[0, 1, 0, 0, 1, 1]","SYNTH_2, SYNTH_5, SYNTH_6",3,True,1.3097299339747908,0.7018719845690491,0.8377780043478398,1.5394650220958817

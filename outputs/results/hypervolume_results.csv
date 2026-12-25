@@ -1,0 +1,2 @@
+hypervolume,reference_volatility,reference_return,reference_point_definition
+0.20038434190602492,0.7761043696702089,-0.7802985311706877,Maximum feasible volatility + 10% margin; minimum feasible return - 10% range margin.

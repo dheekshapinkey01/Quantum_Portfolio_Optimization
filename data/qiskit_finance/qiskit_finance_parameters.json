@@ -1,0 +1,21 @@
+{
+    "provider": "Qiskit Finance RandomDataProvider",
+    "seed": 3,
+    "assets": [
+        "SYNTH_1",
+        "SYNTH_2",
+        "SYNTH_3",
+        "SYNTH_4",
+        "SYNTH_5",
+        "SYNTH_6"
+    ],
+    "number_of_assets": 6,
+    "price_observations": 252,
+    "daily_return_observations": 251,
+    "start_date_argument": "2024-01-01",
+    "end_date_argument": "2024-09-09",
+    "minimum_price": 12.251673755614503,
+    "all_prices_positive": true,
+    "covariance_minimum_eigenvalue": 0.023458700849477453,
+    "seed_selection_method": "First valid seed found in sequential scan from 0 to 99"
+}

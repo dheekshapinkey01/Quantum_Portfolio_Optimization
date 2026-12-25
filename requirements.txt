@@ -1,0 +1,14 @@
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+
+qiskit==2.6.3
+qiskit-aer==0.18.4
+qiskit-algorithms==0.4.0
+qiskit-optimization==0.7.0
+qiskit-finance==0.4.1
+
+streamlit==1.69.0
+yfinance==1.9.0

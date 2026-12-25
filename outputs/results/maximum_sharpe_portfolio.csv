@@ -1,0 +1,2 @@
+bitstring,selection,selected_stocks,number_selected,feasible,expected_return,risk,volatility,sharpe_ratio
+010110,"[0, 1, 0, 1, 1, 0]","TCS, HDFC_BANK, ICICI_BANK",3,True,-0.040163966905642584,0.31641846958342823,0.5625108617470673,-0.10695609808988059

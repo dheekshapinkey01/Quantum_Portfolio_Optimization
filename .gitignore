@@ -1,0 +1,6 @@
+.venv/
+.venv_finance/
+.venv_synthetic/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
